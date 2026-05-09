@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">BELAJAR</string>
+    <string name="Username">Username</string>
+    <string name="FullName">FullName</string>
+    <string name="Password">Password</string>
+    <string name="ConfirmPassword">Confirm Password</string>
+    <string name="REGISTER">REGISTER</string>
+    <string name="LOGIN">LOGIN</string>
+    <string name="MASUK">MASUK</string>
+    <string name="EXIT">EXIT</string>
+    <string name="welcome">Halo</string>
+    <string name="home_message">SELAMAT DATANG DI HOME PAGE JAYAAAA</string>
+</resources>
